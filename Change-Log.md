@@ -6,7 +6,7 @@ This means there should be no more Fader "slamming".
 
 ## New Action -- ClearZone
 ClearZone deactivates the current Zone and zeros all Widgets in the current Zone.
-Very handy if you have an MCU/x Touch etc., that you use to map FX using FXMenu.
+Very handy if you have an MCU, X Touch etc., that you use to map FX using FXMenu.
 
 Typical usage:
 
