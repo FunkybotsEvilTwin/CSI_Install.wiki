@@ -1,10 +1,11 @@
-# May 26, 2023
+# Change Log
+## May 26, 2023
 
-## Fix for slamming faders
+### Fix for slamming faders
 Faders no longer zero when switching Zones.
 This means there should be no more Fader "slamming".
 
-## New Action -- ClearZone
+### New Action -- ClearZone
 ClearZone deactivates the current Zone and zeros all Widgets in the current Zone.
 Very handy if you have an MCU, X Touch etc., that you use to map FX using FXMenu.
 
