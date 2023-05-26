@@ -1,5 +1,5 @@
 # Change Log
-## May 26, 2023
+## 3.0.1 -- May 26, 2023
 
 ### Fix for slamming faders
 Faders no longer zero when switching Zones.
