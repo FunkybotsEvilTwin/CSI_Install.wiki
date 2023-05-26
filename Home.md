@@ -15,7 +15,7 @@ Zone "VST: UAD Harrison 32C (Universal Audio, Inc.)" "Har32C"
 
     	Plugin      		ClearZone
 
-When you press the Plugin you will be returned to the FXMenu.
+When you press Plugin you will be returned to the FXMenu.
 
 
 
