@@ -6,7 +6,7 @@ Replaced by ClearFXSlot
 
 ## New Action -- ClearFXSlot
 ClearFXSlot deactivates the current FX Slot Zone and zeros all Widgets.
-Very handy if you have an 8 channel surface like an MCU, X Touch etc., that you use to map FX using FXMenu.
+Very handy if you have an 8 channel surface like an MCU, X Touch, MCU Extender etc., that you use to map FX using FXMenu.
 
 
 ## 3.0.1 -- May 26, 2023
