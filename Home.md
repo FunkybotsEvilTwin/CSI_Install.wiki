@@ -1,4 +1,16 @@
 # Change Log
+## 3.0.3 -- June 1, 2023
+
+## New Action -- ClearSelectedTrackFX
+ClearSelectedTrackFX deactivates the Selected Track FX Zones and zeros all Widgets.
+
+## New Action -- ClearFocusedFXParam
+ClearFocusedFXParam deactivates the Focused FX Param Zone and zeros all Widgets.
+
+## New Action -- ClearFocusedFX
+ClearFocusedFX deactivates the Focused FX Zone and zeros all Widgets.
+For a good discussion of usage, please see this post from MT4U https://forum.cockos.com/showpost.php?p=2681234&postcount=22727
+
 ## 3.0.2 -- May 29, 2023
 
 ## Removed Action -- ClearZone
