@@ -2,27 +2,27 @@
 
 ## 3.0.4 -- June 3, 2023
 
-## Fix for Issue #1
+### Fix for Issue #1
 Adding a hardware output on a track in Reaper no longer breaks sends on that track.
 
 ## 3.0.3 -- June 1, 2023
 
-## New Action -- ClearSelectedTrackFX
+### New Action -- ClearSelectedTrackFX
 ClearSelectedTrackFX deactivates the Selected Track FX Zones and zeros all Widgets.
 
-## New Action -- ClearFocusedFXParam
+### New Action -- ClearFocusedFXParam
 ClearFocusedFXParam deactivates the Focused FX Param Zone and zeros all Widgets.
 
-## New Action -- ClearFocusedFX
+### New Action -- ClearFocusedFX
 ClearFocusedFX deactivates the Focused FX Zone and zeros all Widgets.
 For a good discussion of usage, please see this post from MT4U https://forum.cockos.com/showpost.php?p=2681234&postcount=22727
 
 ## 3.0.2 -- May 29, 2023
 
-## Removed Action -- ClearZone
+### Removed Action -- ClearZone
 Replaced by ClearFXSlot
 
-## New Action -- ClearFXSlot
+### New Action -- ClearFXSlot
 ClearFXSlot deactivates the current FX Slot Zone and zeros all Widgets.
 Very handy if you have an 8 channel surface like an MCU, X Touch, MCU Extender etc., that you use to map FX using FXMenu.
 
