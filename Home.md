@@ -1,4 +1,10 @@
 # Change Log
+
+## 3.0.4 -- June 3, 2023
+
+## Fix for Issue #1
+Adding a hardware output on a track in Reaper no longer breaks sends on that track.
+
 ## 3.0.3 -- June 1, 2023
 
 ## New Action -- ClearSelectedTrackFX
