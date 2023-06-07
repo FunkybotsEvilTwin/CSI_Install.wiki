@@ -1,5 +1,15 @@
 # Change Log
 
+## 3.0.5 -- June 7, 2023
+
+### Redesigned X Touch Colour Handling
+
+The default is white, as per the X Touch native default.
+
+This should eliminate those little low Track count gotchas.
+
+When a fixed colour or colours are set for the Track Zone, Restore now works properly.
+
 ## 3.0.4 -- June 3, 2023
 
 ### Fix for Issue #1
