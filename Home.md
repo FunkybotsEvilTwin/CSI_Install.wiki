@@ -12,7 +12,7 @@ You can edit the display text.
 
 You can edit the FX name alias.
 
-You need to activate either a Focused FX Zone of an FXSlot Zone via FXMenu.
+You need to activate an auto generated Zone with either a Focused FX Zone or an FXSlot Zone via FXMenu.
 
 Then trigger RemapAutoZone -- e.g. press F4
 
