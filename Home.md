@@ -1,5 +1,39 @@
 # Change Log
 
+## 3.0.6
+
+### New Action -- RemapAutoZone
+
+First, map a widget to this Action : e.g. F4 RemapAutoZone
+
+You can now reorder auto generated Zone lines.
+
+You can edit the display text.
+
+You can edit the FX name alias.
+
+You need to activate either a Focused FX Zone of an FXSlot Zone via FXMenu.
+
+Then trigger RemapAutoZone -- e.g. press F4
+
+A dialog will appear.
+
+You can directly edit the FX alias.
+
+The auto generated Zone lines appear in a list box.
+
+Select an item.
+
+Press the Edit button to edit the display text.
+
+To reorder the item you can press the U and D buttons.
+
+You can also drag outside the list box to reorder -- you cannot drag inside the list box due to some list box limitations.
+
+If you are on a Mac, you can also use the keyboard left/right arrow keys.
+
+Press Save to apply the changes.
+
 ## 3.0.5 -- June 7, 2023
 
 ### Redesigned X Touch Colour Handling
