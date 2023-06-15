@@ -2,6 +2,12 @@
 
 ## 3.0.6
 
+### Improved RemapAutoZone Dialog
+
+Hopefully made things a bit more clear
+
+## 3.0.6
+
 ### New Action -- RemapAutoZone
 
 First, map a widget to this Action : e.g. F4 RemapAutoZone
