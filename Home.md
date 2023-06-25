@@ -1,5 +1,11 @@
 # Change Log
 
+## 3.0.8
+
+### Added Support Files
+
+Support files for the soon to be added SCE24
+
 ## 3.0.7
 
 ### Improved RemapAutoZone Dialog
