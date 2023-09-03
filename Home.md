@@ -1,5 +1,25 @@
 # Change Log
 
+## 3.2.0
+
+### Improvements to Automap and Remap Including a Learn Function
+
+Major improvements to Remap including the ability to see all Widgets for a particular cell, as well as much improved internals for Automap and Remap.
+
+See the Wiki for details - https://github.com/GeoffAWaddington/CSI30Wiki/wiki/FX-Mapping:-Automapping,-Learn-Mode,-and-Remap-Window
+
+### Added Advanced Options for Grouping surfaces
+
+You can now Group Surfaces with regard to Sends, Receives, FXMNenu, Modifiers, etc.
+
+Details to follow soon on the Wiki.
+
+For instance you can set an MCU and Extender to share modifier state without affecting, say, an OSC device.
+
+### Added new "Custom" Associated Zone
+
+You can use this Zone for whatever you would like. It has a Selected Track Navigator.
+
 ## 3.1.0
 
 ### RemapAutoZone Dialog Now Implements Proper Drag n Drop
