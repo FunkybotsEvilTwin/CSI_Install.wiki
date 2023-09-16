@@ -1,4 +1,13 @@
 # Change Log
+## 3.2.1
+
+### Faderport Classic Support
+
+Added support for the original Faderport.
+
+### Implemented ToggleRestrictTextLength for OSC
+
+You can now use ToggleRestrictTextLength for OSC devices.
 
 ## 3.2.0
 
