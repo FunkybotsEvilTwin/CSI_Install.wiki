@@ -1,4 +1,10 @@
 # Change Log
+## 3.2.2
+
+### Fixed GoFXSlot bug
+
+CSI no longer presents dialog if FX slot is empty.
+
 ## 3.2.1
 
 ### Faderport Classic Support
