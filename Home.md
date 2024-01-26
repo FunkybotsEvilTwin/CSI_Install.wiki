@@ -1,4 +1,8 @@
 # Change Log
+## 3.2.3
+
+### Added Asparion D700 support
+
 ## 3.2.2
 
 ### Fixed GoFXSlot bug
